@@ -35,7 +35,7 @@ Every person who joins an organization wants to engage himself with organization
 
 Managers should know how to recognize their team members and appreciate there efforts and hard work.Conventional wisdom proposes to have “Awards & Rewards” program . Recent studies have shown that this awards and rewards program are creating more of a disengaging environment in team.I have written a detailed article on effective way to recognize your team members and keep them motivated .
 
-Empowerment
+### Empowerment
 
 Empowerment is all about making people under you very successful.There are two basic elements as part of empowerment
 
@@ -43,11 +43,11 @@ Empower to complete their day to day activities : Your team members should leave
 Empower them as part of ongoing development : Team members should have continuous growth working for your team .They should feel that they are growing and becoming more and more powerful day by day.This can happen in simple ways — Talk to individuals about there long term career plans and provide training , resources , opportunities , decision making authority. In summary make your project as platform for his career growth.
 Empowerment makes employees feel respected and engaged as they are doing their day to day activities in smooth manner.
 
-Supportive Feedback
+### Supportive Feedback
 
 Feedback is an ongoing process and just don’t do it just during appraisal time. Supervisors must clearly communicate that their feedback comes from a place of caring about the employee being successful – not only for the sake of individual but also for the sake of the team and larger organization.Don’t stop with just giving feedback also ask him how you can help him in improving. This way we can create a more engaging environment . Employees should feel like you are their coach who constantly gives feedback to make them more successful.
 
-# Partnering
+### Partnering
 
 Don’t behave like a boss and behave like a coach . Don’t make decisions and ask your team members to follow it . Try to make them partners in most of the decision that you make . This will make them feel more engaged and more powerful .Here is a list of few areas where you can involve your team members as there partners.
 
@@ -60,16 +60,16 @@ Expectations
 
 No expectations = No productivity . Setting high expectations are the key to everything . Most of the employees fail as expectations are never made clear in first place . Without clear expectations handling performance review is challenging. Setting challenging goals that support the organization’s mission and vision is a critical part of your job as you seek to maximize your human resource . Delegation is not required , participation is also required .
 
-Consideration
+### Consideration
 
 Showing consideration to employees is one of the quickest , easiest and effective ways to increase employee engagement. How to treat an employee who has fallen sick matters a lot. Being inconsiderate towards employees , particularly when it comes to health and wellness issues , is a terrible business decision.  Like sports fan supporting their favorite team  , loyal employees take pride in their organization . This pride shows up in their quality of work and overall positive attitude towards the organization.
 
-Trust
+### Trust
 
 Not trusting employees will lead to disengaging environment . No one feels like working under a manager who doesn’t trust you . Indications of distrust – Not keeping promises , Not giving credit for his work , Micromanaging others work , Lying – any misinterpretation of truth  , Mushroom management , Not admitting your mistakes.
 
-Conclusion
+### Conclusion
 
 Creating an environment where employees feel they are owners of the company is the key for organization to be successful. Managers are completely accountable for creating an engaging environment . Behind every engaged employee you will see a good manager who constantly motivated him to become more and more engaged with the organization.
 
-The entire content in this blog is inspired from Carrots & Sticks Don’t Work
+The entire content in this blog is inspired from a book Carrots & Sticks Don’t Work
