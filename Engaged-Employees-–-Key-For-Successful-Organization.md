@@ -56,7 +56,8 @@ Allow your team members to make decision about their workstation . You should no
 Deciding time and place for team lunch should be made by team members
 Deciding log in and log out time . If your team doesn’t have any dependencies you can ask your team to make a decision about log out and log in time.
 Discussing with your team members before adding a resource.
-Expectations 
+
+### Expectations 
 
 No expectations = No productivity . Setting high expectations are the key to everything . Most of the employees fail as expectations are never made clear in first place . Without clear expectations handling performance review is challenging. Setting challenging goals that support the organization’s mission and vision is a critical part of your job as you seek to maximize your human resource . Delegation is not required , participation is also required .
 
